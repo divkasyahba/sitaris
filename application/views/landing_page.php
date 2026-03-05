@@ -81,6 +81,9 @@
     <a class="btn btn-sm btn-success  " href="<?= base_url() ?>mahasiswa/auth">
       Login Sebagai Mahasiswa
     </a>
+		 <a class="btn btn-sm btn-primary  " href="<?= base_url() ?>mahasiswa/auth/register">
+     Daftar User
+    </a>
   </div>
 </div>
  <div class="card text-center m-4" style="width: 45%;">

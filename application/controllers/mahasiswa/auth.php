@@ -8,6 +8,14 @@ class Auth extends CI_Controller{
 		$this->load->view('mahasiswa/login');
 		$this->load->view('template_administrator/footer');
 	}
+
+	public function register()
+	{
+		$this->load->view('template_administrator/header');
+		$this->load->view('daftar');
+		$this->load->view('template_administrator/footer');
+	}
+	
 	public function proses_login()
 	{
 		$this->form_validation->set_rules('username','username','required',['required' => 'Username wajib di isi!']);
